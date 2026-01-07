@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import {
   Box,
   Flex,
@@ -17,7 +17,11 @@ import mobileImg from "../Assets/Svg/serviceMobile.png";
 import ServiceSecOne from "../Components/ServiceSecOne";
 
 const Service = () => {
-  
+  useEffect(() => {
+    // Scroll to the top of the page when the component mounts
+    window.scrollTo(0, 0);
+  }, []);
+
   const [isMobile] = useMediaQuery("(max-width: 768px)");
 
   return (
@@ -29,9 +33,15 @@ const Service = () => {
           <Flex alignItems="center">
             <Image width="100%" src={mobileImg} />
           </Flex>
-          <Flex flexDirection="column" paddingY="5%">
-            <Text fontSize="28px" fontWeight="600" color="white" width="100%">
-              “Nurturing Nature, Crafting Beauty:
+          <Flex flexDirection="column" paddingY="4%">
+            <Text
+              fontSize={{ base: "18px", sm: "22px", md: "24px" }}
+              fontWeight="600"
+              color="white"
+              width="100%"
+              lineHeight="1.3"
+            >
+              "Nurturing Nature, Crafting Beauty:
               <span
                 style={{
                   fontWeight: "400",
@@ -41,9 +51,15 @@ const Service = () => {
               >
                 Your Landscape, Our Expertise.
               </span>{" "}
-              ”
+              "
             </Text>
-            <Text width="90%" fontSize="14px" color="#E0E0E0" marginLeft="7%">
+            <Text
+              width="90%"
+              fontSize={{ base: "13px", sm: "14px" }}
+              color="#E0E0E0"
+              marginLeft="7%"
+              marginTop="3%"
+            >
               “Explore our comprehensive landscaping services designed to
               transform your outdoor space into a harmonious masterpiece. From
               meticulous design to expert installation and dedicated care, we
@@ -72,15 +88,21 @@ const Service = () => {
         <Box
           paddingX="5%"
           paddingTop="2%"
-          height="800px"
+          height={{ base: "650px", lg: "700px", xl: "750px" }}
           backgroundImage={serviceback}
           color="white"
           backgroundRepeat="no-repeat"
           backgroundSize="cover"
         >
           <Header />
-          <Flex flexDirection="column" paddingY="5%">
-            <Text fontSize="64px" fontWeight="600" color="white" width="60%">
+          <Flex flexDirection="column" paddingY="4%">
+            <Text
+              fontSize={{ base: "36px", lg: "44px", xl: "52px" }}
+              fontWeight="600"
+              color="white"
+              width={{ base: "70%", lg: "60%" }}
+              lineHeight="1.2"
+            >
               “Nurturing Nature, Crafting Beauty:
               <span
                 style={{
@@ -122,18 +144,30 @@ const Service = () => {
           justifyContent="center"
           paddingY={{ base: "7%", md: "3%" }}
         >
-          <Box textAlign={{ base: "center", md: "left" }} marginRight="4%">
-            <Text fontSize={{ base: "22px", md: "48px" }} fontWeight="600">
+          <Box
+            textAlign={{ base: "center", md: "left" }}
+            marginRight={{ base: "0", md: "4%" }}
+          >
+            <Text
+              fontSize={{ base: "24px", sm: "28px", md: "36px", lg: "48px" }}
+              fontWeight="600"
+              lineHeight="1.2"
+            >
               Have a project in mind?
             </Text>
-            <Text fontSize={{ base: "16px", md: "24px" }} fontWeight="600">
+            <Text
+              fontSize={{ base: "16px", sm: "18px", md: "20px", lg: "24px" }}
+              fontWeight="600"
+              marginTop="2"
+            >
               Schedule a consult.
             </Text>
             <Button
               backgroundColor="#09AD00"
               color="white"
-              padding="7% 15%"
-              marginTop="2%"
+              padding={{ base: "5% 10%", md: "7% 15%" }}
+              marginTop={{ base: "5%", md: "2%" }}
+              fontSize={{ base: "14px", md: "16px" }}
             >
               Contact Us
             </Button>

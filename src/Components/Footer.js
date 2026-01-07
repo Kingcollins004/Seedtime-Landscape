@@ -15,37 +15,49 @@ const Footer = () => {
     <Box
       backgroundColor="#F0FFD0"
       color="#002D3A"
-      paddingX="5%"
-      paddingTop="5%"
+      paddingX={{ base: "4%", md: "5%" }}
+      paddingTop={{ base: "4%", md: "5%" }}
       paddingBottom="2%"
     >
-      <Flex flexDirection={{ base: "column", md: "row" }} paddingX="3%">
+      <Flex
+        flexDirection={{ base: "column", md: "row" }}
+        paddingX="3%"
+        gap={{ base: "6", md: "0" }}
+      >
         <Box flex="1">
-          <Text fontSize={{ base: "22px", md: "48px" }} fontWeight="600">
+          <Text
+            fontSize={{ base: "20px", sm: "24px", md: "28px", lg: "36px" }}
+            fontWeight="600"
+            lineHeight="1.2"
+          >
             Sign up for our newsletter
           </Text>
           <Text
             width={{ base: "100%", md: "80%" }}
-            fontSize={{ base: "16px", md: "20px" }}
+            fontSize={{ base: "12px", sm: "14px", md: "15px", lg: "16px" }}
+            marginTop="2%"
           >
             Stay up to date with what’s happening and see our recent works and
             projects
           </Text>
         </Box>
 
-        <Box marginTop={{ base: "5%", md: "0" }} flex="1">
+        <Box flex="1">
           <Input
-            padding={{ base: "7% 4%", md: "4%" }}
-            borderRadius="10px"
+            padding={{ base: "3% 3%", md: "3%" }}
+            borderRadius="8px"
             border="1px solid #017931"
             placeholder="Email address"
+            fontSize={{ base: "12px", md: "14px" }}
           />
           <Button
             backgroundColor="#017931"
-            marginTop="2%"
-            padding="5% 10%"
-            borderRadius="10px"
+            marginTop="3%"
+            padding={{ base: "3% 6%", md: "4% 8%" }}
+            borderRadius="8px"
             color="white"
+            fontSize={{ base: "12px", md: "14px" }}
+            width={{ base: "100%", sm: "auto" }}
           >
             Subscribe
           </Button>
@@ -60,23 +72,39 @@ const Footer = () => {
         marginX="3%"
       >
         <Box flex="1">
-          <Image marginBottom="5%" width="20%" src={logoC} />
-          <Text fontSize={{ base: "16px", md: "20px" }} fontWeight="600">
+          <Image
+            marginBottom="5%"
+            width={{ base: "30%", sm: "25%", md: "20%" }}
+            src={logoC}
+          />
+          <Text
+            fontSize={{ base: "14px", sm: "16px", md: "18px", lg: "20px" }}
+            fontWeight="600"
+            marginBottom="2"
+          >
             PO Box 26, Strathpine Qld, 4500
           </Text>
-          <Text fontSize={{ base: "16px", md: "20px" }} fontWeight="600">
+          <Text
+            fontSize={{ base: "14px", sm: "16px", md: "18px", lg: "20px" }}
+            fontWeight="600"
+            marginBottom="2"
+          >
             (04)02840482
           </Text>
-          <Text fontSize={{ base: "16px", md: "20px" }} fontWeight="600">
+          <Text
+            fontSize={{ base: "14px", sm: "16px", md: "18px", lg: "20px" }}
+            fontWeight="600"
+            marginBottom="2"
+          >
             seedtime.landscape@gmail.com
           </Text>
-          <Flex marginTop={{ base: "5%", md: "2%" }}>
-            <Image marginRight="2%" src={facebook} />
-            <Image marginRight="2%" src={instagram} />
-            <Image marginRight="2%" src={youtube} />
-            <Image marginRight="2%" src={tiktok} />
-            <Image marginRight="2%" src={houxx} />
-            <Image marginRight="2%" src={pinterest} />
+          <Flex marginTop={{ base: "5%", md: "3%" }} gap="2" flexWrap="wrap">
+            <Image width={{ base: "32px", md: "auto" }} src={facebook} />
+            <Image width={{ base: "32px", md: "auto" }} src={instagram} />
+            <Image width={{ base: "32px", md: "auto" }} src={youtube} />
+            <Image width={{ base: "32px", md: "auto" }} src={tiktok} />
+            <Image width={{ base: "32px", md: "auto" }} src={houxx} />
+            <Image width={{ base: "32px", md: "auto" }} src={pinterest} />
           </Flex>
         </Box>
 

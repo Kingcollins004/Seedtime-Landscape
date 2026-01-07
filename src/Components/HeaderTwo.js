@@ -79,7 +79,7 @@ const HeaderTwo = () => {
     <Box>
       {isMobile ? (
         <Flex alignItems="center" backgroundColor="#F0FFD0" padding="3%">
-          <Image width="20%" src={logo} />
+          <Image width={{ base: "35%", sm: "25%" }} src={logo} />
           <Spacer />
 
           <Menu>

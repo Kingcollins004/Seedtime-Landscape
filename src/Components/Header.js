@@ -30,8 +30,8 @@ const NavLinkWithLine = ({ to, children }) => {
   const [isMobile] = useMediaQuery("(max-width: 768px)");
 
   return (
-    <Box marginX="5%" position="relative">
-      <Text fontSize="16px" fontWeight="600">
+    <Box marginX={{ base: "3%", md: "5%" }} position="relative">
+      <Text fontSize={{ base: "14px", md: "16px" }} fontWeight="600">
         {isMobile ? (
           <NavLink
             to={to}
@@ -78,8 +78,8 @@ const Header = () => {
   return (
     <Box>
       {isMobile ? (
-        <Flex padding="3%">
-          <Image width="20%" src={logo} />
+        <Flex padding="2%" alignItems="center">
+          <Image width={{ base: "30%", sm: "22%" }} src={logo} />
           <Spacer />
 
           <Menu>
@@ -96,6 +96,7 @@ const Header = () => {
                   Home
                 </NavLinkWithLine>
               </MenuItem>
+
               <MenuItem width="100%">
                 <Image src={renderIcon(ServiceNA, ServiceA)} />
                 <NavLinkWithLine
@@ -114,6 +115,7 @@ const Header = () => {
                   Portfolio
                 </NavLinkWithLine>
               </MenuItem>
+
               <MenuItem>
                 <Image src={renderIcon(ReviewsNA, ReviewsA)} />
                 <NavLinkWithLine
@@ -123,6 +125,7 @@ const Header = () => {
                   Reviews
                 </NavLinkWithLine>
               </MenuItem>
+
               <MenuItem>
                 <Image src={renderIcon(ContactNA, ContactA)} />
                 <NavLinkWithLine
@@ -132,6 +135,7 @@ const Header = () => {
                   Contact
                 </NavLinkWithLine>
               </MenuItem>
+
               <Box textAlign="center">
                 <Button
                   backgroundColor="#FFB445"

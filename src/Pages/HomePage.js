@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import {
   Box,
   Text,
@@ -19,8 +19,13 @@ import SeedtimeLandscaping from "../Components/SeedtimeLandscaping";
 import HomeServiceP from "../Components/HomeServiceP";
 import Footer from "../Components/Footer";
 import mobileImg from "../Assets/Svg/mobileImg.svg";
+import { Link } from "react-router-dom";
 const HomePage = () => {
   const [isMobile] = useMediaQuery("(max-width: 768px)");
+  useEffect(() => {
+    // Scroll to the top of the page when the component mounts
+    window.scrollTo(0, 0);
+  }, []);
 
   return (
     <Box backgroundColor="#002D3A" color="white">
@@ -31,8 +36,13 @@ const HomePage = () => {
           <Flex alignItems="center">
             <Image width="100%" src={mobileImg} />
           </Flex>
-          <Flex flexDirection="column" paddingY="5%">
-            <Text fontSize="28px" fontWeight="600" color="white" width="100%">
+          <Flex flexDirection="column" paddingY="4%">
+            <Text
+              fontSize={{ base: "20px", sm: "24px", md: "28px" }}
+              fontWeight="600"
+              color="white"
+              width="100%"
+            >
               Experience the{" "}
               <span
                 style={{
@@ -45,28 +55,34 @@ const HomePage = () => {
               </span>{" "}
               in your own backyard
             </Text>
-            <Text width="90%" fontSize="14px" color="#E0E0E0" marginLeft="7%">
+            <Text
+              width="90%"
+              fontSize={{ base: "12px", sm: "13px" }}
+              color="#E0E0E0"
+              marginLeft="5%"
+              marginTop="3%"
+            >
               "Transform your outdoor space into a haven of natural beauty,
               where every detail is a brushstroke of tranquility and every
               corner a masterpiece of serenity. Discover the harmony of
               landscaping that brings the artistry of nature to your doorstep."
             </Text>
           </Flex>
-          <Flex>
+          <Flex alignItems="center" justifyContent="space-between">
             <Button
               backgroundColor="#FFB445"
               color="white"
-              borderRadius="10px"
-              paddingY="8%"
-              // paddingX="15%"
-              width="227px"
-              float="right"
+              borderRadius="8px"
+              paddingY={{ base: "4%", sm: "5%" }}
+              paddingX={{ base: "4%", sm: "auto" }}
+              width={{ base: "150px", sm: "180px" }}
+              fontSize={{ base: "12px", sm: "13px" }}
             >
-              Book an appointment
+              <Link to="/appointment">Book an appointment</Link>
             </Button>
             <Spacer />
-            <Box float="right">
-              <Image width="60%" src={arrowDown} />
+            <Box>
+              <Image width={{ base: "50%", sm: "60%" }} src={arrowDown} />
             </Box>
           </Flex>
         </Box>
@@ -74,15 +90,20 @@ const HomePage = () => {
         <Box
           paddingX="5%"
           paddingTop="2%"
-          height="800px"
+          height={{ base: "650px", lg: "700px", xl: "750px" }}
           backgroundImage={intoImage}
           color="white"
           backgroundRepeat="no-repeat"
           backgroundSize="cover"
         >
           <Header />
-          <Flex flexDirection="column" paddingY="5%">
-            <Text fontSize="64px" fontWeight="600" color="white" width="40%">
+          <Flex flexDirection="column" paddingY="4%">
+            <Text
+              fontSize={{ base: "40px", lg: "48px", xl: "52px" }}
+              fontWeight="600"
+              color="white"
+              width={{ base: "50%", lg: "40%" }}
+            >
               Experience the{" "}
               <span
                 style={{
@@ -95,7 +116,12 @@ const HomePage = () => {
               </span>{" "}
               in your own backyard
             </Text>
-            <Text width="45%" fontSize="20px" color="#E0E0E0" marginLeft="7%">
+            <Text
+              width={{ base: "55%", lg: "45%" }}
+              fontSize={{ base: "14px", lg: "16px" }}
+              color="#E0E0E0"
+              marginLeft="7%"
+            >
               "Transform your outdoor space into a haven of natural beauty,
               where every detail is a brushstroke of tranquility and every
               corner a masterpiece of serenity. Discover the harmony of
@@ -123,7 +149,7 @@ const HomePage = () => {
       <Flex
         flexDirection={{ base: "column", md: "row" }}
         paddingX="5%"
-        paddingBottom="5%"
+        paddingBottom="3%"
       >
         <Flex
           flexDirection="column"
@@ -157,14 +183,8 @@ const HomePage = () => {
           alignItems="center"
           marginTop="2%"
         >
-          <Flex
-            width="90%"
-            flexDirection={{ base: "column", md: "column" }}
-          >
-            <Flex
-              justifyContent="center"
-              width={{ base: "100%", md: "50%" }}
-            >
+          <Flex width="90%" flexDirection={{ base: "column", md: "column" }}>
+            <Flex justifyContent="center" width={{ base: "100%", md: "50%" }}>
               <Image marginRight="5px" src={dot} />
               <Text textAlign="left" fontSize="20px" fontWeight="600">
                 Installation
