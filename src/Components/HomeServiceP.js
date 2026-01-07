@@ -3,11 +3,11 @@ import React from "react";
 import transformBefore from "../Assets/Svg/transformBefore.svg";
 import transformDesign from "../Assets/Svg/transformDesign.svg";
 import transformAfter from "../Assets/Svg/transformAfter.svg";
-import transformMaintenance from "../Assets/Svg/transformMaintenance.svg";
-import serviceImg1 from "../Assets/Svg/serviceImg1.svg";
-import serviceImg2 from "../Assets/Svg/serviceImg2.svg";
-import serviceImg3 from "../Assets/Svg/serviceImg3.svg";
-import serviceImg4 from "../Assets/Svg/serviceImg4.svg";
+import transformMaintenance from "../Assets/Svg/transformMaintenance.png";
+import serviceImg1 from "../Assets/Svg/serviceImg1.png";
+import serviceImg2 from "../Assets/Svg/serviceImg2.png";
+import serviceImg3 from "../Assets/Svg/serviceImg3.png";
+import serviceImg4 from "../Assets/Svg/serviceImg4.png";
 import dot from "../Assets/Svg/dot.svg";
 import client1 from "../Assets/Svg/client1.svg";
 import client2 from "../Assets/Svg/client2.svg";
@@ -16,17 +16,25 @@ import client4 from "../Assets/Svg/client4.svg";
 import client5 from "../Assets/Svg/client5.svg";
 import client6 from "../Assets/Svg/client6.svg";
 import logoC from "../Assets/Svg/logoC.svg";
+import { Link } from "react-router-dom";
 
 const HomeServiceP = () => {
   return (
-    <Box padding="8% 0 0 0" backgroundColor="#002D3A">
+    <Box
+      padding={{ base: "5% 0 0 0", md: "6% 0 0 0" }}
+      backgroundColor="#002D3A"
+    >
       <Box paddingX="5%" textAlign="center">
-        <Text fontSize={{ base: "24px", md: "32px" }} fontWeight="600">
+        <Text
+          fontSize={{ base: "20px", md: "24px", lg: "28px" }}
+          fontWeight="600"
+        >
           We transform backyards
         </Text>
         <Text
-          fontSize={{ base: "14px", md: "16px" }}
-          marginX={{ base: "5%", md: "20%" }}
+          fontSize={{ base: "12px", md: "14px" }}
+          marginX={{ base: "3%", sm: "5%", md: "15%", lg: "20%" }}
+          marginTop="2%"
         >
           Transforming ordinary backyards into extraordinary outdoor
           sanctuaries. Our expertise lies in turning your vision into a
@@ -37,42 +45,53 @@ const HomeServiceP = () => {
 
       <Flex
         flexDirection={{ base: "column", md: "row" }}
-        alignItems="center"
+        alignItems={{ base: "stretch", md: "flex-start" }}
         paddingX="5%"
         marginTop="5%"
+        gap={{ base: "6", md: "4" }}
       >
         <Box flex="1">
           <Image
-            width={{ base: "100%", md: "370px" }}
-            height={{ base: "100%", md: "430px" }}
+            width="100%"
+            height={{ base: "auto", md: "320px" }}
+            objectFit="cover"
+            borderRadius="8px"
             src={transformBefore}
           />
-          <Flex>
+          <Flex marginTop="2">
             <Image marginRight="5px" src={dot} />
-            <Text fontSize="20px" fontWeight="600">
+            <Text fontSize={{ base: "16px", md: "18px" }} fontWeight="600">
               Before
             </Text>
           </Flex>
           <Text
             fontSize={{ base: "14px", md: "16px" }}
             width={{ base: "100%", md: "90%" }}
+            marginTop="2"
           >
             Witness the canvas before our touch – a snapshot of the existing
             space that sparks the inspiration for transformation.
           </Text>
         </Box>
 
-        <Box marginTop={{ base: "5%", md: "0" }} flex="1">
-          <Image width="370px" height="430px" src={transformDesign} />
-          <Flex>
+        <Box flex="1">
+          <Image
+            width="100%"
+            height={{ base: "auto", md: "320px" }}
+            objectFit="cover"
+            borderRadius="8px"
+            src={transformDesign}
+          />
+          <Flex marginTop="2">
             <Image marginRight="5px" src={dot} />
-            <Text fontSize="20px" fontWeight="600">
+            <Text fontSize={{ base: "16px", md: "18px" }} fontWeight="600">
               Design
             </Text>
           </Flex>
           <Text
-            fontSize={{ base: "14px", md: "16px" }}
+            fontSize={{ base: "12px", md: "14px" }}
             width={{ base: "100%", md: "90%" }}
+            marginTop="1"
           >
             Dive into the creative journey as our experts craft a personalized
             design, envisioning the possibilities and shaping the blueprint for
@@ -80,17 +99,24 @@ const HomeServiceP = () => {
           </Text>
         </Box>
 
-        <Box marginTop={{ base: "5%", md: "0" }} flex="1">
-          <Image width="370px" height="430px" src={transformAfter} />
-          <Flex>
+        <Box flex="1">
+          <Image
+            width="100%"
+            height={{ base: "auto", md: "320px" }}
+            objectFit="cover"
+            borderRadius="8px"
+            src={transformAfter}
+          />
+          <Flex marginTop="2">
             <Image marginRight="5px" src={dot} />
-            <Text fontSize="20px" fontWeight="600">
+            <Text fontSize={{ base: "16px", md: "18px" }} fontWeight="600">
               After
             </Text>
           </Flex>
           <Text
-            fontSize={{ base: "14px", md: "16px" }}
+            fontSize={{ base: "12px", md: "14px" }}
             width={{ base: "100%", md: "90%" }}
+            marginTop="1"
           >
             Experience the magic of metamorphosis. The "After" captures the
             breathtaking realization of the design, showcasing the transformed
@@ -98,17 +124,24 @@ const HomeServiceP = () => {
           </Text>
         </Box>
 
-        <Box marginTop={{ base: "5%", md: "0" }} flex="1">
-          <Image width="370px" height="430px" src={transformMaintenance} />
-          <Flex>
+        <Box flex="1">
+          <Image
+            width="100%"
+            height={{ base: "auto", md: "320px" }}
+            objectFit="cover"
+            borderRadius="8px"
+            src={transformMaintenance}
+          />
+          <Flex marginTop="2">
             <Image marginRight="5px" src={dot} />
-            <Text fontSize="20px" fontWeight="600">
+            <Text fontSize={{ base: "16px", md: "18px" }} fontWeight="600">
               Maintenance
             </Text>
           </Flex>
           <Text
-            fontSize={{ base: "14px", md: "16px" }}
+            fontSize={{ base: "12px", md: "14px" }}
             width={{ base: "100%", md: "90%" }}
+            marginTop="1"
           >
             Our commitment doesn't end with the transformation. "Maintenance"
             reveals the ongoing care, ensuring your outdoor haven remains a
@@ -122,13 +155,19 @@ const HomeServiceP = () => {
         textAlign="center"
         marginTop={{ base: "8%", md: "3%" }}
       >
-        <Button
-          backgroundColor="white"
-          padding={{ base: "9% 7%", md: "2% 5%" }}
-          borderRadius="10px"
-        >
-          Book an Inspection
-        </Button>
+        <Link to="/book-appointment">
+          <Button
+            backgroundColor="white"
+            padding={{ base: "9% 7%", md: "2% 5%" }}
+            borderRadius="10px"
+            _hover={{
+              backgroundColor: "white",
+              color: "#002D3A",
+            }}
+          >
+            Book an appointment
+          </Button>
+        </Link>
       </Box>
 
       <Box paddingX="5%" marginTop="10%">
@@ -181,14 +220,16 @@ const HomeServiceP = () => {
                 landscape remains vibrant, healthy, and impeccably maintained.
               </Text>
               <Box width={{ base: "100%", md: "60%" }} marginTop="3%">
-                <Button
-                  backgroundColor="white"
-                  padding="7% 9%"
-                  borderRadius="10px"
-                  fontWeight="500"
-                >
-                  View More
-                </Button>
+                <Link to="/services">
+                  <Button
+                    backgroundColor="white"
+                    padding="7% 9%"
+                    borderRadius="10px"
+                    fontWeight="500"
+                  >
+                    View More
+                  </Button>
+                </Link>
               </Box>
             </Box>
           </Flex>
@@ -224,14 +265,20 @@ const HomeServiceP = () => {
                 sustainability.
               </Text>
               <Box width={{ base: "100%", md: "60%" }} marginTop="3%">
-                <Button
-                  backgroundColor="white"
-                  padding="7% 9%"
-                  borderRadius="10px"
-                  fontWeight="500"
-                >
-                  View More
-                </Button>
+                <Link to="/services">
+                  <Button
+                    backgroundColor="white"
+                    padding="7% 9%"
+                    borderRadius="10px"
+                    fontWeight="500"
+                    _hover={{
+                      backgroundColor: "#F0FFD0",
+                      color: "#002D3A",
+                    }}
+                  >
+                    View More
+                  </Button>
+                </Link>
               </Box>
             </Flex>
 
@@ -273,14 +320,20 @@ const HomeServiceP = () => {
                 cherished arboreal assets.
               </Text>
               <Box width={{ base: "100%", md: "60%" }} marginTop="3%">
-                <Button
-                  backgroundColor="white"
-                  padding="7% 9%"
-                  borderRadius="10px"
-                  fontWeight="500"
-                >
-                  View More
-                </Button>
+                <Link to="/services">
+                  <Button
+                    backgroundColor="white"
+                    padding="7% 9%"
+                    borderRadius="10px"
+                    fontWeight="500"
+                    _hover={{
+                      backgroundColor: "#F0FFD0",
+                      color: "#002D3A",
+                    }}
+                  >
+                    View More
+                  </Button>
+                </Link>
               </Box>
             </Box>
           </Flex>
@@ -315,14 +368,20 @@ const HomeServiceP = () => {
                 materials, leaving your space clean and refreshed.
               </Text>
               <Box width={{ base: "100%", md: "60%" }} marginTop="3%">
-                <Button
-                  backgroundColor="white"
-                  padding="7% 9%"
-                  borderRadius="10px"
-                  fontWeight="500"
-                >
-                  View More
-                </Button>
+                <Link to="/services">
+                  <Button
+                    backgroundColor="white"
+                    padding="7% 9%"
+                    borderRadius="10px"
+                    fontWeight="500"
+                    _hover={{
+                      backgroundColor: "#F0FFD0",
+                      color: "#002D3A",
+                    }}
+                  >
+                    View More
+                  </Button>
+                </Link>
               </Box>
             </Flex>
 
@@ -386,8 +445,12 @@ const HomeServiceP = () => {
               color="white"
               padding="7% 15%"
               marginTop="2%"
+              _hover={{
+                backgroundColor: "#002D3A",
+                color: "white",
+              }}
             >
-              Contact Us
+              <Link to="/contact">Contact Us</Link>
             </Button>
           </Box>
           <Flex

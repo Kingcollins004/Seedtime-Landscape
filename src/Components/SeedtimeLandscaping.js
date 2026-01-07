@@ -7,10 +7,11 @@ import {
   useMediaQuery,
 } from "@chakra-ui/react";
 import React from "react";
-import landscapeImg1 from "../Assets/Svg/landscapeImg1.svg";
-import landscapeImg2 from "../Assets/Svg/landscapeImg2.svg";
-import landscapeImg3 from "../Assets/Svg/landscapeImg3.svg";
+import landscapeImg1 from "../Assets/Svg/landscapeImg1.png";
+import landscapeImg2 from "../Assets/Svg/landscapeImg2.png";
+import landscapeImg3 from "../Assets/Svg/landscapeImg3.png";
 import dot from "../Assets/Svg/dot.svg";
+import { Link } from "react-router-dom";
 
 const SeedtimeLandscaping = () => {
   const [isMobile] = useMediaQuery("(max-width: 768px)");
@@ -20,16 +21,19 @@ const SeedtimeLandscaping = () => {
       justifyContent="center"
       flexDirection="column"
       alignItems="center"
-      paddingY={{ base: "5%", md: "4%" }}
-      paddingX="5%"
+      paddingY={{ base: "4%", md: "3%" }}
+      paddingX={{ base: "4%", md: "5%" }}
       backgroundColor="#F0FFD0"
       color="#002D3A"
     >
-      <Box textAlign="center">
-        <Text fontWeight="600" fontSize={{ base: "20px", md: "32px" }}>
+      <Box textAlign="center" paddingX={{ base: "3%", md: "0" }}>
+        <Text
+          fontWeight="600"
+          fontSize={{ base: "20px", md: "24px", lg: "28px" }}
+        >
           Seedtime landscaping
         </Text>
-        <Text>
+        <Text fontSize={{ base: "13px", md: "14px" }} marginTop="2%">
           Crafting outdoor spaces that blend beauty, functionality, and
           sustainability.
         </Text>
@@ -43,18 +47,24 @@ const SeedtimeLandscaping = () => {
         <Box margin="0" flex="1.5">
           <Image src={landscapeImg1} />
         </Box>
-        <Box marginLeft="10px" flex="1">
+        <Box
+          marginLeft={{ base: "0", md: "10px" }}
+          marginTop={{ base: "4%", md: "0" }}
+          flex="1"
+        >
           <Text
             color="#017931"
-            fontSize={{ base: "26px", md: "40px" }}
+            fontSize={{ base: "22px", md: "32px", lg: "40px" }}
             fontWeight="600"
             textAlign={{ base: "center", md: "left" }}
+            lineHeight={{ base: "1.3", md: "1.2" }}
           >
             We believe in things well crafted and designed
           </Text>
           <Text
             textAlign={{ base: "center", md: "left" }}
             marginTop="2%"
+            fontSize={{ base: "12px", md: "14px" }}
             width={{ base: "100%", md: "80%" }}
           >
             From our meticulous woodwork and custom furniture to carefully
@@ -67,18 +77,24 @@ const SeedtimeLandscaping = () => {
             width="100%"
             justifyContent={{ base: "center", md: "flex-start" }}
           >
-            <Button
-              fontSize="16px"
-              fontWeight="500"
-              borderRadius="10px"
-              backgroundColor="#017931"
-              color="white"
-              paddingX="5%"
-              paddingY={{ base: "7%", md: "4%" }}
-              marginTop="2%"
-            >
-              Book and Inspection
-            </Button>
+            <Link to="/book-appointment">
+              <Button
+                fontSize={{ base: "12px", md: "14px" }}
+                fontWeight="500"
+                borderRadius="8px"
+                backgroundColor="#017931"
+                color="white"
+                paddingX={{ base: "8%", md: "12%" }}
+                paddingY={{ base: "4%", sm: "5%", md: "12%" }}
+                marginTop={{ base: "5%", md: "7%" }}
+                _hover={{
+                  backgroundColor: "#002D3A",
+                  color: "white",
+                }}
+              >
+                Book an appointment
+              </Button>
+            </Link>
           </Flex>
         </Box>
       </Flex>
@@ -88,20 +104,26 @@ const SeedtimeLandscaping = () => {
         marginTop="5%"
         alignItems="center"
       >
-        <Box marginRight="20px" flex="1">
+        <Box
+          marginRight={{ base: "0", md: "20px" }}
+          marginTop={{ base: "4%", md: "0" }}
+          flex="1"
+        >
           <Text
             color="#017931"
-            fontSize={{ base: "26px", md: "40px" }}
+            fontSize={{ base: "22px", md: "32px", lg: "40px" }}
             fontWeight="600"
             textAlign={{ base: "center", md: "left" }}
+            lineHeight={{ base: "1.3", md: "1.2" }}
           >
             You need an awesome backyard
           </Text>
           <Text
             margin="3%"
             textAlign={{ base: "center", md: "left" }}
+            fontSize={{ base: "14px", md: "16px" }}
             width={{ base: "100%", md: "80%" }}
-            fontWeight={{ base: "600", md: "400" }}
+            fontWeight={{ base: "500", md: "400" }}
           >
             At seedtime we know you want an awesome background right? your
             problems are:
@@ -129,18 +151,24 @@ const SeedtimeLandscaping = () => {
             width="100%"
             justifyContent={{ base: "center", md: "flex-start" }}
           >
-            <Button
-              fontSize="16px"
-              fontWeight="500"
-              borderRadius="10px"
-              backgroundColor="#017931"
-              color="white"
-              paddingX="5%"
-              paddingY={{ base: "7%", md: "4%" }}
-              marginTop="2%"
-            >
-              Book and Inspection
-            </Button>
+            <Link to="/book-appointment">
+              <Button
+                fontSize="16px"
+                fontWeight="500"
+                borderRadius="10px"
+                backgroundColor="#017931"
+                color="white"
+                paddingX="15%"
+                paddingY={{ base: "7%", md: "18%" }}
+                marginTop="2%"
+                _hover={{
+                  backgroundColor: "#002D3A",
+                  color: "white",
+                }}
+              >
+                Book an appointment
+              </Button>
+            </Link>
           </Flex>
         </Box>
         <Box margin="0" flex="1.5">
